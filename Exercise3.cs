@@ -6,20 +6,36 @@ namespace BCTF5_LS
     {
         public static void Run()
         {
-            Console.WriteLine("Enter the first number:");
-            int num1 = int.Parse(Console.ReadLine());
+            Random random = new Random();
+            int secretNumber = random.Next(1, 101);
 
-            Console.WriteLine("Enter the second number:");
-            int num2 = int.Parse(Console.ReadLine());
+            int guess = 0;
 
-            int sum = num1 + num2;
-
-            if (num1 == num2)
+            while (guess != secretNumber)
             {
-                sum = sum * 3;
-            }
+                Console.WriteLine("Guess the number (1-100):");
 
-            Console.WriteLine(sum);
+                bool isValid = int.TryParse(Console.ReadLine(), out guess);
+
+                if (!isValid)
+                {
+                    Console.WriteLine("Invalid input! Enter a number.");
+                    continue;
+                }
+
+                if (guess < secretNumber)
+                {
+                    Console.WriteLine("Too low!");
+                }
+                else if (guess > secretNumber)
+                {
+                    Console.WriteLine("Too high!");
+                }
+                else
+                {
+                    Console.WriteLine("Correct! You guessed the number.");
+                }
+            }
         }
     }
 }

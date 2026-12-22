@@ -1,5 +1,4 @@
 ﻿using System;
-using System.Text;
 
 namespace BCTF5_LS
 {
@@ -7,18 +6,12 @@ namespace BCTF5_LS
     {
         public static void Run()
         {
-            Console.OutputEncoding = Encoding.UTF8;
+            Console.WriteLine("Enter a number:");
+            int number = int.Parse(Console.ReadLine());
 
-            Console.WriteLine("Enter your age:");
-            int age = int.Parse(Console.ReadLine());
-
-            if (age >= 18)
+            for (int i = 1; i <= 10; i++)
             {
-                Console.WriteLine("გილოცავ! ხმის მიცემის უფლება გაქვთ.");
-            }
-            else
-            {
-                Console.WriteLine("სამწუხაროდ ხმის მიცემის უფლება ჯერ არ გაქვთ.");
+                Console.WriteLine($"{number} * {i} = {number * i}");
             }
         }
     }
