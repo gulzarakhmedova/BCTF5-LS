@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="BCTF5-LS/BCTF5-LS.csproj" />
+  <Project Path="Lesson 6/Lesson 6.csproj" />
+  <Project Path="Task1/Task1.csproj" Id="e736fc7a-8fb5-4b5c-9592-b07895e834c9" />
+  <Project Path="Task2/Task2.csproj" Id="ea2e2836-b22c-43ef-aee4-609dcedebeef" />
 </Solution>
