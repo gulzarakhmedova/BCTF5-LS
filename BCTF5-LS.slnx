@@ -1,4 +1,8 @@
 <Solution>
+  <Folder Name="/Lesson 5/">
+    <Project Path="Davaleba 1/Davaleba 1.csproj" Id="5f3f9b2b-f3bf-46d9-8c04-79931d2c0241" />
+    <Project Path="Davaleba 2/Davaleba 2.csproj" Id="12b0acfa-1d88-4012-af26-85d8194b8cb4" />
+  </Folder>
   <Project Path="Lesson 6/Lesson 6.csproj" />
   <Project Path="Task1/Task1.csproj" Id="e736fc7a-8fb5-4b5c-9592-b07895e834c9" />
   <Project Path="Task2/Task2.csproj" Id="ea2e2836-b22c-43ef-aee4-609dcedebeef" />
